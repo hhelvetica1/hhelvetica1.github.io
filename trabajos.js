@@ -5,7 +5,7 @@
   Para agregar uno: copiá el ejemplo de abajo, sacale las barras y completalo.
 
   - titulo:   nombre del trabajo.
-  - tipo:     uno de estos: "web", "logos", "flyers", "visuales", "merch".
+  - tipo:     uno de estos: "web", "logos", "flyers", "portadas", "visuales", "merch".
               (es lo que usa el filtro de "qué hago").
   - anio:     año del trabajo. Opcional.
   - texto:    una o dos líneas contando qué hiciste. Opcional.
@@ -39,6 +39,11 @@ window.TRABAJOS = [
     link: "https://ficcionesbanda.github.io/",
   },
   {
+    titulo: "gun club: ficciones, gilda manson y leittt",
+    tipo: "flyers",
+    imagenes: ["img/trabajos/gun-club-1.jpg"],
+  },
+  {
     titulo: "aniversario de dinorah",
     tipo: "flyers",
     imagenes: ["img/trabajos/dinorah-aniversario-1.jpg", "img/trabajos/dinorah-aniversario-2.jpg"],
@@ -65,21 +70,21 @@ window.TRABAJOS = [
   },
   {
     titulo: "eqle",
-    tipo: "visuales",
+    tipo: "portadas",
     texto: "portada de single.",
     imagenes: ["img/trabajos/eqle-1.jpg"],
     entero: true,
   },
   {
     titulo: "mirándonos, last dance",
-    tipo: "visuales",
+    tipo: "portadas",
     texto: "portada de single.",
     imagenes: ["img/trabajos/mirandonos-1.jpg"],
     entero: true,
   },
   {
     titulo: "te perdiste todo",
-    tipo: "visuales",
+    tipo: "portadas",
     texto: "portada del ep de ficciones.",
     imagenes: ["img/trabajos/te-perdiste-todo-portada-1.jpg"],
     entero: true,

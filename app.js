@@ -3,7 +3,7 @@
 const esc = (v) =>
   String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 
-const TIPOS = { web: 'web', logos: 'logos', flyers: 'flyers', visuales: 'visuales', merch: 'merch' };
+const TIPOS = { web: 'web', logos: 'logos', flyers: 'flyers', portadas: 'portadas', visuales: 'visuales', merch: 'merch' };
 const sinMovimiento = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 // ---------- Las letras ----------
