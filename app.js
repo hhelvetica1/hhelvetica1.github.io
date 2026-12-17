@@ -5,7 +5,6 @@ const esc = (v) =>
 
 const TIPOS = { web: 'web', logos: 'logos', flyers: 'flyers', visuales: 'visuales', merch: 'merch' };
 const sinMovimiento = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const tactil = matchMedia('(hover: none)').matches;
 
 // ---------- Las letras ----------
 
@@ -67,8 +66,6 @@ async function letrasQueCambian() {
       }
     });
   }
-
-  document.getElementById('pista').textContent = tactil ? 'tocá las letras' : 'pasá el mouse por las letras';
 }
 
 // ---------- Trabajos ----------
