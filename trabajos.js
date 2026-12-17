@@ -47,11 +47,6 @@ window.TRABAJOS = [
     imagenes: ["img/trabajos/dia-de-muertos-1.jpg"],
   },
   {
-    titulo: "sombra club con dinorah y lori",
-    tipo: "flyers",
-    imagenes: ["img/trabajos/sombra-club-dinorah-1.jpg"],
-  },
-  {
     titulo: "debut de digitalis",
     tipo: "flyers",
     imagenes: ["img/trabajos/digitalis-debut-1.jpg"],
@@ -127,11 +122,6 @@ window.TRABAJOS = [
     imagenes: ["img/trabajos/establecer-un-rio-1.jpg"],
   },
   {
-    titulo: "ficciones, placeres, dinorah y gilda manson",
-    tipo: "flyers",
-    imagenes: ["img/trabajos/placeres-5-7-1.jpg"],
-  },
-  {
     titulo: "cursi no muere",
     tipo: "flyers",
     imagenes: ["img/trabajos/cursi-no-muere-1.jpg"],
@@ -165,11 +155,6 @@ window.TRABAJOS = [
     titulo: "presentación de «te perdiste todo»",
     tipo: "flyers",
     imagenes: ["img/trabajos/te-perdiste-todo-1.jpg"],
-  },
-  {
-    titulo: "la joda del pelado",
-    tipo: "flyers",
-    imagenes: ["img/trabajos/joda-del-pelado-1.jpg"],
   },
   {
     titulo: "viandas solidarias",
