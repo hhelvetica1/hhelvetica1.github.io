@@ -77,6 +77,7 @@ a { color: inherit; text-underline-offset: .18em; }
   cursor: default;
   touch-action: manipulation;
 }
+.nombre .corte { display: none; }
 
 /* Una sola frase arriba a la izquierda, a la altura del menú. */
 .lema {
@@ -219,6 +220,10 @@ a { color: inherit; text-underline-offset: .18em; }
   .menu { gap: 1rem; padding: 1rem; font-size: .95rem; }
   .menu { left: 0; justify-content: flex-end; flex-wrap: wrap; }
   .lema { position: static; order: -1; max-width: 18em; margin-bottom: 1rem; }
+  /* En el celu el nombre va en tres líneas (hel / vet / ica) y llena la pantalla. */
+  .portada { padding-top: 4rem; }
+  .nombre { font-size: min(62vw, 46svh); line-height: .82; }
+  .nombre .corte { display: inline; }
   .servicios button { grid-template-columns: 1fr; }
   .grilla li, .grilla li.grande { grid-column: 1 / -1; }
   .seccion { padding: 4.5rem 1.25rem; }
