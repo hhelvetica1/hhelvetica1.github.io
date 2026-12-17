@@ -216,14 +216,18 @@ a { color: inherit; text-underline-offset: .18em; }
 
 /* ---------- Celu ---------- */
 
+/* Pantallas paradas (celu, iPad vertical): el nombre va en tres líneas
+   (hel / vet / ica), llena la pantalla y la frase queda abajo como epígrafe. */
+@media (orientation: portrait) and (max-width: 1100px) {
+  .portada { padding-top: 4rem; }
+  .nombre { font-size: min(62vw, 34svh); line-height: .82; }
+  .nombre .corte { display: inline; }
+  .lema { position: static; max-width: 20em; margin-top: 1rem; font-size: clamp(.9rem, 2.2vw, 1.3rem); }
+}
+
 @media (max-width: 640px) {
   .menu { gap: 1rem; padding: 1rem; font-size: .95rem; }
   .menu { left: 0; justify-content: flex-end; flex-wrap: wrap; }
-  .lema { position: static; max-width: 20em; margin-top: 1rem; font-size: .9rem; }
-  /* En el celu el nombre va en tres líneas (hel / vet / ica) y llena la pantalla. */
-  .portada { padding-top: 4rem; }
-  .nombre { font-size: min(62vw, 44svh); line-height: .82; }
-  .nombre .corte { display: inline; }
   .servicios button { grid-template-columns: 1fr; }
   .grilla li, .grilla li.grande { grid-column: 1 / -1; }
   .seccion { padding: 4.5rem 1.25rem; }
