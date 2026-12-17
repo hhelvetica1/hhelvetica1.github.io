@@ -219,10 +219,10 @@ a { color: inherit; text-underline-offset: .18em; }
 @media (max-width: 640px) {
   .menu { gap: 1rem; padding: 1rem; font-size: .95rem; }
   .menu { left: 0; justify-content: flex-end; flex-wrap: wrap; }
-  .lema { position: static; order: -1; max-width: 18em; margin-bottom: 1rem; }
+  .lema { position: static; max-width: 20em; margin-top: 1rem; font-size: .9rem; }
   /* En el celu el nombre va en tres líneas (hel / vet / ica) y llena la pantalla. */
   .portada { padding-top: 4rem; }
-  .nombre { font-size: min(62vw, 46svh); line-height: .82; }
+  .nombre { font-size: min(62vw, 44svh); line-height: .82; }
   .nombre .corte { display: inline; }
   .servicios button { grid-template-columns: 1fr; }
   .grilla li, .grilla li.grande { grid-column: 1 / -1; }
