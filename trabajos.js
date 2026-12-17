@@ -78,6 +78,20 @@ window.TRABAJOS = [
     entero: true,
   },
   {
+    titulo: "te perdiste todo",
+    tipo: "visuales",
+    texto: "portada del ep de ficciones.",
+    imagenes: ["img/trabajos/te-perdiste-todo-portada-1.jpg"],
+    entero: true,
+  },
+  {
+    titulo: "remera de ficciones",
+    tipo: "merch",
+    texto: "diseño de remera: frente y espalda.",
+    imagenes: ["img/trabajos/remera-ficciones-1.jpg"],
+    entero: true,
+  },
+  {
     titulo: "recital 360",
     tipo: "flyers",
     imagenes: ["img/trabajos/recital-360-1.jpg"],
