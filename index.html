@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>helvetica, diseño gráfico</title>
+<meta name="description" content="helvetica: diseño gráfico desde mar del plata. páginas web, logos, flyers, visuales y merch para bandas y marcas.">
+<meta property="og:title" content="helvetica, diseño gráfico">
+<meta property="og:description" content="páginas web, logos, flyers, visuales y merch para bandas y marcas.">
+<meta property="og:image" content="img/trabajos/ficciones-1.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Solo las letras de "helvetica", para que pese casi nada -->
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Climate+Crisis&family=Fraunces:ital,opsz,wght@1,9..144,900&family=Instrument+Serif:ital@1&family=Major+Mono+Display&family=Monoton&family=Pirata+One&family=Rubik+Mono+One&text=helvetica&display=block" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<nav class="menu">
+  <a href="#trabajos">trabajos</a>
+  <a href="#servicios">qué hago</a>
+  <a href="#contacto">contacto</a>
+</nav>
+
+<header class="portada">
+  <h1 class="nombre" aria-label="helvetica"><span>h</span><span>e</span><span>l</span><span>v</span><span>e</span><span>t</span><span>i</span><span>c</span><span>a</span></h1>
+  <div class="bajada">
+    <p>diseño gráfico para bandas, marcas y gente que hace cosas. desde mar del plata.</p>
+    <a class="boton" href="https://instagram.com/hhelvetica1" target="_blank" rel="noopener">escribime por instagram</a>
+  </div>
+  <p class="pista" id="pista" aria-hidden="true">pasá el mouse por las letras</p>
+</header>
+
+<main>
+  <section id="servicios" class="seccion">
+    <h2>qué hago</h2>
+    <ul class="servicios">
+      <li><button data-tipo="web"><span class="s-nombre">páginas web</span><span class="s-desc">como la de ficciones: rápidas, hechas a mano y que se ven bien en el celu.</span></button></li>
+      <li><button data-tipo="logos"><span class="s-nombre">logos</span><span class="s-desc">identidad para tu banda o tu marca, lista para usar en todos lados.</span></button></li>
+      <li><button data-tipo="flyers"><span class="s-nombre">flyers</span><span class="s-desc">para fechas, lanzamientos y fiestas, en formato posteo e historia.</span></button></li>
+      <li><button data-tipo="visuales"><span class="s-nombre">visuales</span><span class="s-desc">tapas de discos, visuales para shows y piezas para redes.</span></button></li>
+      <li><button data-tipo="merch"><span class="s-nombre">remeras y merch</span><span class="s-desc">diseños para remeras, buzos, stickers y todo lo que se pueda estampar.</span></button></li>
+    </ul>
+  </section>
+
+  <section id="trabajos" class="seccion">
+    <h2>trabajos</h2>
+    <div class="filtros" id="filtros" role="group" aria-label="filtrar trabajos"></div>
+    <ul class="grilla" id="grilla"></ul>
+  </section>
+</main>
+
+<footer id="contacto" class="contacto">
+  <h2>¿hacemos algo?</h2>
+  <a class="mail" href="mailto:marchioripedro1@gmail.com">marchioripedro1@gmail.com</a>
+  <a class="ig" href="https://instagram.com/hhelvetica1" target="_blank" rel="noopener">instagram @hhelvetica1</a>
+  <p class="firma">helvetica, mar del plata, 2026</p>
+</footer>
+
+<dialog class="visor" id="visor" aria-labelledby="visor-titulo">
+  <button class="cerrar" id="cerrar" aria-label="cerrar">×</button>
+  <div class="visor-fotos" id="visor-fotos"></div>
+  <div class="visor-info">
+    <h3 id="visor-titulo"></h3>
+    <p id="visor-meta" class="meta"></p>
+    <p id="visor-texto"></p>
+    <a id="visor-link" class="boton" target="_blank" rel="noopener">verlo online</a>
+  </div>
+</dialog>
+
+<script src="trabajos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
