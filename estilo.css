@@ -150,8 +150,10 @@ a { color: inherit; text-underline-offset: .18em; }
   display: grid; grid-template-columns: repeat(12, minmax(0, 1fr));
   gap: 2.5rem 1.5rem;
 }
-.grilla li { grid-column: span 4; }
-.grilla li.grande { grid-column: span 8; }
+.grilla li { grid-column: span 3; }
+.grilla li.grande { grid-column: span 6; grid-row: span 2; }
+.grilla li.grande .trabajo img { aspect-ratio: auto; height: calc(100% - 4.2rem); }
+.grilla li.grande .trabajo { height: 100%; }
 .grilla li.vacio { grid-column: 1 / -1; font-size: 1.3rem; max-width: 40ch; }
 
 .trabajo {
@@ -161,7 +163,7 @@ a { color: inherit; text-underline-offset: .18em; }
   cursor: zoom-in;
 }
 .trabajo img {
-  width: 100%; aspect-ratio: 4 / 3; object-fit: cover;
+  width: 100%; aspect-ratio: 4 / 5; object-fit: cover;
   background: var(--azul);
   margin-bottom: .8rem;
 }
@@ -236,7 +238,11 @@ a { color: inherit; text-underline-offset: .18em; }
   .menu { gap: 1rem; padding: 1rem; font-size: .95rem; }
   .menu { left: 0; justify-content: flex-end; flex-wrap: wrap; }
   .servicios button { grid-template-columns: 1fr; }
-  .grilla li, .grilla li.grande { grid-column: 1 / -1; }
+  .grilla { gap: 1.75rem .9rem; }
+  .grilla li { grid-column: span 6; }
+  .grilla li.grande { grid-column: 1 / -1; grid-row: auto; }
+  .grilla li.grande .trabajo img { aspect-ratio: 4 / 3; height: auto; }
+  .t-titulo { font-size: 1.05rem; }
   .seccion { padding: 4.5rem 1.25rem; }
   .visor[open] { display: block; overflow-y: auto; }
   .visor-fotos { max-height: none; overflow: visible; }
