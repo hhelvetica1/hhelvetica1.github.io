@@ -13,6 +13,8 @@
               En la grilla se ven en formato 1080x1350 (4:5).
   - link:     si el trabajo está online (una web, un instagram). Opcional.
   - grande:   true si querés que ocupe más lugar en la grilla. Opcional.
+  - entero:   true si la tapa no es 4:5 (por ejemplo una portada cuadrada)
+              y querés que se vea entera, sin recortar. Opcional.
 
   Ejemplo:
 
@@ -60,6 +62,20 @@ window.TRABAJOS = [
     titulo: "mishta prod",
     tipo: "logos",
     imagenes: ["img/trabajos/mishta-prod-1.jpg", "img/trabajos/mishta-prod-2.jpg"],
+  },
+  {
+    titulo: "eqle",
+    tipo: "visuales",
+    texto: "portada de single.",
+    imagenes: ["img/trabajos/eqle-1.jpg"],
+    entero: true,
+  },
+  {
+    titulo: "mirándonos, last dance",
+    tipo: "visuales",
+    texto: "portada de single.",
+    imagenes: ["img/trabajos/mirandonos-1.jpg"],
+    entero: true,
   },
   {
     titulo: "recital 360",

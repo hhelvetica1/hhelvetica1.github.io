@@ -84,7 +84,7 @@ function dibujarFiltros() {
 function dibujarTrabajos() {
   const vistos = trabajos.filter((t) => filtro === 'todo' || t.tipo === filtro);
   grilla.innerHTML = vistos.map((t) => `
-    <li class="${t.grande ? 'grande' : ''}">
+    <li class="${[t.grande && 'grande', t.entero && 'entero'].filter(Boolean).join(' ')}">
       <button class="trabajo" data-i="${trabajos.indexOf(t)}">
         <img src="${esc(t.imagenes[0])}" alt="${esc(t.titulo)}" loading="lazy">
         <span class="t-titulo">${esc(t.titulo)}</span>

@@ -167,6 +167,8 @@ a { color: inherit; text-underline-offset: .18em; }
   background: var(--azul);
   margin-bottom: .8rem;
 }
+/* Tapas que no son 4:5 (portadas cuadradas): enteras, apoyadas abajo. */
+.grilla li.entero .trabajo img { object-fit: contain; object-position: center bottom; background: none; }
 .trabajo:hover img { outline: 4px solid var(--rosa); outline-offset: -4px; }
 .trabajo:focus-visible { outline: 3px solid var(--rosa); outline-offset: 4px; }
 .t-titulo { display: block; font-size: 1.35rem; font-weight: 700; letter-spacing: -.02em; }
