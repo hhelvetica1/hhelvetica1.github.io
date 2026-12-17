@@ -60,7 +60,7 @@ a { color: inherit; text-underline-offset: .18em; }
 }
 
 .nombre {
-  margin: 0 0 2rem -.04em;
+  margin: 0 0 0 -.04em;
   font-size: clamp(4.2rem, 24.6vw, 30rem);
   font-weight: 700;
   line-height: .8;
@@ -78,20 +78,15 @@ a { color: inherit; text-underline-offset: .18em; }
   touch-action: manipulation;
 }
 
-/* Fila de pie de afiche: qué, dónde y contacto. */
-.bajada {
-  display: grid;
-  grid-template-columns: 2fr 1fr auto;
-  gap: .4rem 1.5rem;
-  border-top: 2px solid var(--tinta);
-  padding-top: .8rem;
-  font-size: clamp(1rem, 1.5vw, 1.25rem);
+/* Una sola frase arriba a la izquierda, a la altura del menú. */
+.lema {
+  position: absolute; top: 1.25rem; left: 1.5rem;
+  margin: 0;
+  max-width: 22em;
   font-weight: 700;
-  letter-spacing: -.01em;
+  line-height: 1.3;
+  text-wrap: balance;
 }
-.bajada p { margin: 0; }
-.bajada a { text-decoration: none; color: var(--azul); }
-.bajada a:hover { text-decoration: underline; }
 
 /* ---------- Secciones ---------- */
 
@@ -222,8 +217,8 @@ a { color: inherit; text-underline-offset: .18em; }
 
 @media (max-width: 640px) {
   .menu { gap: 1rem; padding: 1rem; font-size: .95rem; }
-  .bajada { grid-template-columns: 1fr auto; }
-  .bajada p:first-child { grid-column: 1 / -1; }
+  .menu { left: 0; justify-content: flex-end; flex-wrap: wrap; }
+  .lema { position: static; order: -1; max-width: 18em; margin-bottom: 1rem; }
   .servicios button { grid-template-columns: 1fr; }
   .grilla li, .grilla li.grande { grid-column: 1 / -1; }
   .seccion { padding: 4.5rem 1.25rem; }
