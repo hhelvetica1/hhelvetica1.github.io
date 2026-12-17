@@ -69,6 +69,12 @@ window.TRABAJOS = [
     imagenes: ["img/trabajos/mishta-prod-1.jpg", "img/trabajos/mishta-prod-2.jpg"],
   },
   {
+    titulo: "ficciones",
+    tipo: "logos",
+    texto: "logo de la banda.",
+    imagenes: ["img/trabajos/logo-ficciones-1.jpg", "img/trabajos/logo-ficciones-2.jpg"],
+  },
+  {
     titulo: "eqle",
     tipo: "portadas",
     texto: "portada de single.",
