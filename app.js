@@ -76,8 +76,7 @@ const filtros = document.getElementById('filtros');
 let filtro = 'todo';
 
 function dibujarFiltros() {
-  const hay = [...new Set(trabajos.map((t) => t.tipo))].filter((t) => TIPOS[t]);
-  const opciones = ['todo', ...Object.keys(TIPOS).filter((t) => hay.includes(t) || t === filtro)];
+  const opciones = ['todo', ...Object.keys(TIPOS)];
   filtros.innerHTML = opciones.map((t) => `
     <button data-filtro="${t}" aria-pressed="${t === filtro}">${t === 'todo' ? 'todo' : TIPOS[t]}</button>`).join('');
 }
