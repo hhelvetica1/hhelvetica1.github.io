@@ -188,9 +188,9 @@ window.TRABAJOS = [
     imagenes: ["img/trabajos/bruxismo-1.jpg"],
   },
   {
-    titulo: "ana corona: convocados",
+    titulo: "ana corona",
     tipo: "flyers",
-    imagenes: ["img/trabajos/ana-corona-1.jpg", "img/trabajos/ana-corona-2.jpg", "img/trabajos/ana-corona-3.jpg"],
+    imagenes: ["img/trabajos/ana-corona-3.jpg", "img/trabajos/ana-corona-1.jpg", "img/trabajos/ana-corona-2.jpg"],
   },
   {
     titulo: "presentación de «te perdiste todo»",
