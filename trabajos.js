@@ -180,7 +180,7 @@ window.TRABAJOS = [
   {
     titulo: "digitalis, sara salvia y gilda manson",
     tipo: "flyers",
-    imagenes: ["img/trabajos/gilda-manson-1.jpg", "img/trabajos/gilda-manson-2.jpg", "img/trabajos/gilda-manson-3.jpg"],
+    imagenes: ["img/trabajos/gilda-manson-1.jpg"],
   },
   {
     titulo: "bruxismo, los sentimientos y hay escarcha",
