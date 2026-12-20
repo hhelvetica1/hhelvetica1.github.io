@@ -187,7 +187,8 @@ a { color: inherit; text-underline-offset: .18em; }
   text-decoration-thickness: .06em;
 }
 .contacto .mail:hover { text-decoration-color: var(--rosa); }
-.contacto .ig { display: inline-block; margin-top: 1.5rem; font-size: 1.4rem; font-weight: 700; }
+.contacto .ig { display: block; width: fit-content; margin-top: 1.5rem; font-size: 1.4rem; font-weight: 700; }
+.contacto .ig + .ig { margin-top: .6rem; }
 .firma { margin: 6rem 0 0; font-size: .9rem; opacity: .75; }
 
 /* ---------- Visor ---------- */
